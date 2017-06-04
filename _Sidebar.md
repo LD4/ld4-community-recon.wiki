@@ -4,4 +4,4 @@
 - [Meeting Notes/Agenda Docs](Meetings.md#meeting-agenda--notes)
 - [Call Information](Meetings.md#call-information-using-zoom)
 
-### [Other Communication Channels]()
+### [Other Communication Channels](Meetings.md#other-communication-methods)
