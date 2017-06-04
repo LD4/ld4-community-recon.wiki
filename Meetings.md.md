@@ -2,8 +2,6 @@
 
 The Recon Working Group has regular meetings (using Zoom video conferencing software) for catching up on work, sharing ideas, and discussing any issues. The frequency is bi-weekly, the length is 30 minutes, and if there are no agenda items 2 days before a meeting, it will be cancelled. 
 
-## Meeting Times
-
 Every 2 weeks on Mondays at [9:00:00 am PDT, 11:00:00 am CDT, 12:00:00 noon EDT, 5:00:00 pm BST, 6:00:00 pm CEST, 16:00:00 UTC (GMT).](https://www.timeanddate.com/worldclock/meetingdetails.html?year=2017&month=6&day=5&hour=16&min=0&sec=0&p1=1240&p2=127&p3=64&p4=179&p5=136&p6=37)
 
 ## Meeting Agenda / Notes
