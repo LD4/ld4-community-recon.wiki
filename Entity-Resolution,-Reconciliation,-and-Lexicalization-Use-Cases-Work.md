@@ -1,7 +1,7 @@
-# Entity Resolution, Reconciliation, and Lexicalization Use Cases Work
-### Group Work, June-October
+## Entity Resolution, Reconciliation, and Lexicalization Use Cases Work
+#### Group Work, June-October
 
-## Use Case Work Plan
+### Use Case Work Plan
 
 We want to gather then analyze use cases around entity resolution, reconciliation, and lexicalization in order to help guide our collaborative work this year. The high-level work plan is:
 
@@ -15,7 +15,7 @@ We want to gather then analyze use cases around entity resolution, reconciliatio
     - 2. Abstract out workflow & identify shared pieces;
     - 3. Other work areas as identified.
 
-## Use Case Gathering
+### Use Case Gathering
 
 - See / comment on / edit the template for gathered use cases here: https://github.com/LD4P/ld4-community-recon/issues/20
 - Add your use cases as issues on this repository with the label "use-case" (see an example [here](https://github.com/LD4P/ld4-community-recon/issues/21)
