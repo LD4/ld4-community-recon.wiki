@@ -6,4 +6,4 @@
 
 ### [Other Communication Channels](Meetings.md#other-communication-methods)
 
-### [Use Case Work]()
+### [Use Case Work](Entity-Resolution,-Reconciliation,-and-Lexicalization-Use-Cases-Work)
