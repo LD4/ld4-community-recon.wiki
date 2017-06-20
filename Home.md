@@ -2,4 +2,4 @@
 
 * [Calls / Meetings Information](Meetings.md)
 * [All Communication Channels](Meetings.md#other-communication-methods)
-* [Use Case Work](Entity-Resolution,-Reconciliation,-and-Lexicalization-Use-Cases-Work)
+* [Use Case Work](Entity-Resolution-and-Reconciliation-Use-Cases-Work)
