@@ -15,9 +15,9 @@ We want to gather then analyze use cases around entity resolution and reconcilia
     - 2. Abstract out workflow & identify shared pieces;
     - 3. Other work areas as identified.
 
-### Use Case Gathering
+### Use Case Action Items
 
 - See / comment on / edit the template for gathered use cases here: https://github.com/LD4P/ld4-community-recon/blob/master/issue_template.md ;
-- Add your use cases as issues on this repository with the label "use-case";
-- Review and discuss use cases as gathered by commenting on the issues;
+- [Add your use cases as issues on this repository with the label `use-case`](https://github.com/LD4P/ld4-community-recon/issues/new);
+- Review and discuss use cases gathered by commenting on the issues with label `use-case`: https://github.com/LD4P/ld4-community-recon/issues?q=is%3Aissue+is%3Aopen+label%3Ause-case
 - Check the status of the Use Case work by looking at the Use Case Project Board: https://github.com/LD4P/ld4-community-recon/projects/3 .
