@@ -7,5 +7,5 @@ Mailing lists and other methods of communicating out to the broader LOD communit
 |Europeana LOD|https://groups.google.com/forum/#!forum/europeana-lod|   |
 |Samvera Community mail-lists|https://groups.google.com/forum/?hl=en#!forum/samvera-community|   |
 |Samvera Metadata list|https://groups.google.com/forum/?hl=en#!forum/samvera-metadata|   |
-
+|Metadata Support Group Slack|https://metadatasupportgroup.slack.com/|   |
 
