@@ -12,7 +12,20 @@ Mailing lists and other methods of communicating out to the broader LOD communit
 | LD4 Partners list         |  |  | Christina |
 | Islandora Community       |  |  | Christina |
 | DLF AIG List              |  |  | Christina? |
-| DLF Community List        |  |  | Christina? |
+| DLF Announce              |  |  | Christina? |
 | BIBFRAME list             |  |  |  |
 | Code4Lib                  |  |  |  |
-| ALCTS or LITA lists?      |  |  |  |
+| ALCTS Central             |  |  |  |
+| ACRL Digital Curation Interest Group |  |  |  |
+| AMIA-L (public) |  |  |  |
+| ARLISNA  |  |  |  |
+| Digital curation google group   |  |  |  |
+| DPLA Hubs List   |  |  |  |
+| Metadata Interest Group (ALA) |  |  |  |
+| Metadata Librarians |  |  |  | 
+| PCC               |  |  | Christina |
+| SAA metadata and digital objects roundtable |  |  |  |
+| MarcEdit List  |  |  |  |
+| LITA-L  |  |  |  |
+| OCUL Digital Curation |  |  |  | 
+
