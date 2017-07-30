@@ -1,7 +1,7 @@
 Mailing lists and other methods of communicating out to the broader LOD communities.
 
-| Group | URL | Use Case Call |
-|-------|-----|---------------|
+| Group | URL | Use Case Call | Contact |
+|-------|-----|---------------|---------|
 |Fedora (fcrepo) mail-lists (because of native RDF metadata)|https://groups.google.com/forum/#!forum/fedora-community and https://groups.google.com/forum/#!forum/fedora-tech|   | Conal?  |
 |the international LODLAM list|https://groups.google.com/forum/#!forum/lod-lam|   | Conal?  |
 |Europeana LOD|https://groups.google.com/forum/#!forum/europeana-lod|   | Conal?   |
