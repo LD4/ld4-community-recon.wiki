@@ -25,7 +25,7 @@ Mailing lists and other methods of communicating out to the broader LOD communit
 | Metadata Librarians |  |  | Chrissy | 
 | PCC               |  |  | Christina |
 | SAA metadata and digital objects roundtable |  |  | Chrissy |
-| MarcEdit List  |  |  |  |
+| MarcEdit List  |  |  | Chrissy |
 | LITA-L  |  |  |  |
 | OCUL Digital Curation |  |  |  | 
 
