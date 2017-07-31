@@ -22,9 +22,9 @@ Mailing lists and other methods of communicating out to the broader LOD communit
 | Digital curation google group   |  |  |  |
 | DPLA Hubs List   |  |  |  |
 | Metadata Interest Group (ALA) |  |  |  |
-| Metadata Librarians |  |  |  | 
+| Metadata Librarians |  |  | Chrissy | 
 | PCC               |  |  | Christina |
-| SAA metadata and digital objects roundtable |  |  |  |
+| SAA metadata and digital objects roundtable |  |  | Chrissy |
 | MarcEdit List  |  |  |  |
 | LITA-L  |  |  |  |
 | OCUL Digital Curation |  |  |  | 
