@@ -14,7 +14,7 @@ Mailing lists and other methods of communicating out to the broader LOD communit
 | DLF AIG List              |  |  | Christina? |
 | DLF Announce              |  |  | Christina? |
 | BIBFRAME list             |  |  |  |
-| Code4Lib                  |  |  |  |
+| Code4Lib                  |  |  | Chrissy |
 | ALCTS Central             |  |  |  |
 | ACRL Digital Curation Interest Group |  |  |  |
 | AMIA-L (public) |  |  |  |
