@@ -8,13 +8,13 @@ Mailing lists and other methods of communicating out to the broader LOD communit
 | Samvera Community         | https://groups.google.com/forum/?hl=en#!forum/samvera-community |    | Arwen   |
 | Samvera Metadata          | https://groups.google.com/forum/?hl=en#!forum/samvera-metadata  |    | Arwen   |
 | Metadata Support Group    | https://metadatasupportgroup.slack.com/               |           | Julie   |
-| DLF AIG Metadata WG list  | https://groups.google.com/forum/#!forum/dlf-aig-metadata-assessment-working-group |    | Christina? |
+| DLF AIG Metadata WG list  | https://groups.google.com/forum/#!forum/dlf-aig-metadata-assessment-working-group |  Done  | Christina? |
 | LD4 Partners list         |  |  | Christina |
 | Islandora Community       |  |  | Christina |
 | DLF AIG List              |  |  | Christina? |
 | DLF Announce              |  |  | Christina? |
 | BIBFRAME list             |  |  |  |
-| Code4Lib                  |  |  | Chrissy |
+| Code4Lib                  |  | Done | Chrissy |
 | ALCTS Central             |  |  |  |
 | ACRL Digital Curation Interest Group |  |  |  |
 | AMIA-L (public) |  |  |  |
