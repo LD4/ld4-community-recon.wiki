@@ -7,9 +7,9 @@ Mailing lists and other methods of communicating out to the broader LOD communit
 | Europeana LOD             | https://groups.google.com/forum/#!forum/europeana-lod    |           | Conal?  |
 | Samvera Community         | https://groups.google.com/forum/?hl=en#!forum/samvera-community |    | Arwen   |
 | Samvera Metadata          | https://groups.google.com/forum/?hl=en#!forum/samvera-metadata  |    | Arwen   |
-| Metadata Support Group    | https://metadatasupportgroup.slack.com/               |           | Julie   |
+| Metadata Support Group    | https://metadatasupportgroup.slack.com/                  |           | Julie   |
 | DLF AIG Metadata WG list  | https://groups.google.com/forum/#!forum/dlf-aig-metadata-assessment-working-group |  Done  | Christina? |
-| LD4 Partners list         |  |  | Christina |
+| LD4 Partners list         | https://groups.google.com/forum/#!forum/ld4all | Done | Christina |
 | Islandora Community       |  |  | Christina |
 | DLF AIG List              |  |  | Christina? |
 | DLF Announce              |  |  | Christina? |
