@@ -19,7 +19,7 @@ Mailing lists and other methods of communicating out to the broader LOD communit
 | ACRL Digital Curation Interest Group |  |  |  |
 | AMIA-L (public) |  |  |  |
 | ARLISNA  |  |  |  |
-| Digital curation google group   |  |  |  |
+| Digital curation google group   | digital-curation@googlegroups.com | Done | Brian |
 | DPLA Hubs List   |  |  |  |
 | Metadata Interest Group (ALA) |  |  |  |
 | Metadata Librarians |  |  | Chrissy | 
