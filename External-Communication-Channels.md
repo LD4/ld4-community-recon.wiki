@@ -13,7 +13,7 @@ Mailing lists and other methods of communicating out to the broader LOD communit
 | Islandora Community       |  |  | Christina |
 | DLF AIG List              |  |  | Christina? |
 | DLF Announce              |  |  | Christina? |
-| BIBFRAME list             |  |  |  |
+| BIBFRAME list             | BIBFRAME@LISTSERV.LOC.GOV | Done | Brian |
 | Code4Lib                  |  | Done | Chrissy |
 | ALCTS Central             |  |  |  |
 | ACRL Digital Curation Interest Group |  |  |  |
