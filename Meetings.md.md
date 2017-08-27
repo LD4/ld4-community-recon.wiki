@@ -11,7 +11,6 @@ Every 2 weeks on Mondays at [9:00:00 am PDT, 11:00:00 am CDT, 12:00:00 noon EDT,
 - [Monday, 3 July 2017, 16:00:00 UTC (GMT)-16:30:00 UTC (GMT)](2017-07-03.md)
 - [Monday, 17 July 2017, 16:00:00 UTC (GMT)-16:30:00 UTC (GMT)](2017-07-17.md)
 - [Monday, 31 July 2017, 16:00:00 UTC (GMT)-16:30:00 UTC (GMT)](2017-07-31.md)
-- [Monday, 14 August 2017, 16:00:00 UTC (GMT)-16:30:00 UTC (GMT)](2017-08-14.md)
 - [Monday, 28 August 2017, 16:00:00 UTC (GMT)-16:30:00 UTC (GMT)](2017-08-28.md)
 - [Monday, 11 September 2017, 16:00:00 UTC (GMT)-16:30:00 UTC (GMT)](2017-09-11.md)
 - [Monday, 25 September 2017, 16:00:00 UTC (GMT)-16:30:00 UTC (GMT)](2017-09-25.md)
